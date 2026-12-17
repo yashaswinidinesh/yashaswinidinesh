@@ -1,4 +1,6 @@
-# Hi 👋 I'm Yashaswini Dinesh
+<div align="center">
+  <img src="assets/banner.svg" alt="Yashaswini Dinesh" width="100%">
+</div>
 
 ## 🚀 About Me
 
