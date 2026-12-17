@@ -3,18 +3,10 @@
 ## 🚀 About Me
 
 - 🎓 MS Software Engineering @ San Jose State University (GPA: 3.8)
-- 💻 Software Engineer — Cloud Infrastructure, AI/ML, Full Stack
-- ⚡ Focus: Distributed Systems, Agentic AI, Real-Time Backends
-- 🏆 Hackathon Winner @ CodeDay, DXC Technology 2023
+- 💻 DevOps Engineering Intern @ Elekta
+- ☁️ Previously Cloud Migration Engineer @ DXC Technology (2.5+ years)
 - 📄 Published Researcher — IJSREM Vol. 7(9), 2023
 - 🔬 Library Research Scholar @ SJSU — presenting at 2026 ASEE Annual Conference
-
-## 🧠 What I Build
-
-- ⚙️ Production infrastructure systems (Linux, Prometheus, Kafka, Kubernetes)
-- 🤖 AI-powered applications (LLMs, multi-agent systems, real-time transcription)
-- ☁️ Cloud-native platforms (AWS EKS, Terraform, Docker, CI/CD)
-- 📊 Data pipelines and observability systems
 
 ## 🛠 Tech Stack
 
@@ -47,30 +39,20 @@
 
 ## 🚀 Featured Projects
 
-### ⚡ [Self-Healing Infrastructure Platform](https://github.com/yashaswinidinesh/selfhealstack-2)
-- ML-driven platform that watches Prometheus metrics, detects anomalies and auto-remediates Kubernetes services without human intervention
-- Reduced on-call interventions by **65%** and cut recovery time from **30 minutes to 4 minutes**
-- Stack: Python, Kafka, Prometheus, Kubernetes, AWS EKS, Terraform, scikit-learn
+### ⚡ [selfhealstack-2](https://github.com/yashaswinidinesh/selfhealstack-2)
+- Kafka · Prometheus · Kubernetes · AWS EKS · Terraform · scikit-learn
 
-### 🤖 [TwinMind Live Meeting Suggestions](https://github.com/yashaswinidinesh/twinmind-assignment)
-- Real-time AI copilot that transcribes live audio, maintains session memory and surfaces 3 context-aware suggestions every 30 seconds
-- Two-path inference architecture keeping end-to-end latency under **2 seconds**
-- Stack: Next.js, TypeScript, Whisper, Groq API, FastAPI, PostgreSQL
+### 🤖 [twinmind-assignment](https://github.com/yashaswinidinesh/twinmind-assignment)
+- Next.js · TypeScript · Whisper · Groq API · FastAPI · PostgreSQL
 
-### 🧠 [Debate Intelligence System](https://github.com/yashaswinidinesh/Debate-Intelligence-System-)
-- Multi-agent LLM system where PRO, CON and judge agents argue in structured rounds with Redis-backed shared state
-- Sub-**200ms** latency with WebSocket streaming and complete session isolation
-- Stack: Python, FastAPI, LangChain, Redis, WebSocket, React
+### 🧠 [Debate-Intelligence-System](https://github.com/yashaswinidinesh/Debate-Intelligence-System-)
+- Python · FastAPI · LangChain · Redis · WebSocket · React
 
-### 🔍 [CrossQuery Multi-Modal Search Engine](https://github.com/yashaswinidinesh/Cross-Query)
-- Semantic search accepting text, image or voice via shared CLIP embedding space with hybrid vector and BM25 ranking
-- Results in under **100ms** across all three modalities
-- Stack: Python, FastAPI, CLIP, Whisper, Docker
+### 🔍 [Cross-Query](https://github.com/yashaswinidinesh/Cross-Query)
+- Python · FastAPI · CLIP · Whisper · Docker
 
-### 🌐 [Network Path Analyzer](https://github.com/yashaswinidinesh/Network-Path-Analyzer)
-- C++ probe engine using raw sockets measuring TCP/IP latency with DNS timing isolated from transport delays
-- Reduced degraded path detection time by **70%** with Prometheus alerting
-- Stack: C++, Python, TCP/IP, Raw Sockets, PostgreSQL, Prometheus
+### 🌐 [Network-Path-Analyzer](https://github.com/yashaswinidinesh/Network-Path-Analyzer)
+- C++ · Python · TCP/IP · Raw Sockets · PostgreSQL · Prometheus
 
 ## 🏆 Achievements
 
@@ -86,9 +68,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/yashaswini-dinesh-roopa)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat&logo=google-chrome&logoColor=white)](https://yashaswinidineshportfolio.netlify.app)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:yashaswini.dinesh@sjsu.edu)
-
-## ⚡ Engineering Philosophy
-*Build systems that stay up, not demos that crash on Monday.*
 
 ---
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yashaswinidinesh&show_icons=true&theme=dark&hide_border=true)
