@@ -1,0 +1,40 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#1d2531" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" fill="#0a0d12"/>
+  <rect width="1200" height="260" fill="url(#grid)"/>
+
+  <rect x="40" y="32" width="1120" height="196" rx="10" fill="#0d1117" stroke="#2a3544" stroke-width="1.5"/>
+
+  <rect x="40" y="32" width="1120" height="36" rx="10" fill="#10141b"/>
+  <rect x="40" y="56" width="1120" height="12" fill="#10141b"/>
+  <line x1="40" y1="68" x2="1160" y2="68" stroke="#1d2531" stroke-width="1"/>
+  <circle cx="64" cy="50" r="6" fill="#e37e7e"/>
+  <circle cx="86" cy="50" r="6" fill="#e3b57e"/>
+  <circle cx="108" cy="50" r="6" fill="#7ee3b5"/>
+  <text x="134" y="55" font-family="JetBrains Mono, monospace" font-size="13" fill="#4b5767">~/yashaswini-dinesh — whoami</text>
+
+  <text x="72" y="104" font-family="JetBrains Mono, monospace" font-size="14" fill="#7e8b9c">
+    <tspan fill="#7ee3b5">$</tspan> whoami
+  </text>
+
+  <text x="72" y="150" font-family="Space Grotesk, Arial, sans-serif" font-size="42" font-weight="700" fill="#ffffff" letter-spacing="-1">
+    Yashaswini Dinesh
+  </text>
+
+  <text x="72" y="180" font-family="JetBrains Mono, monospace" font-size="14" fill="#e3b57e">
+    DevOps Engineering Intern @ Elekta · ex Cloud Migration Engineer @ DXC Technology
+  </text>
+
+  <text x="72" y="206" font-family="JetBrains Mono, monospace" font-size="12.5" fill="#7e8b9c">
+    MS Software Engineering · San Jose State University · GPA 3.8 · 2027
+  </text>
+
+  <circle cx="1120" cy="50" r="4" fill="#7ee3b5">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
