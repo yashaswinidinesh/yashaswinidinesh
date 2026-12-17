@@ -42,19 +42,40 @@
 ## 🚀 Featured Projects
 
 ### ⚡ [selfhealstack-2](https://github.com/yashaswinidinesh/selfhealstack-2)
-- Kafka · Prometheus · Kubernetes · AWS EKS · Terraform · scikit-learn
+- Python · Kafka · Redis · Prometheus · Kubernetes · Terraform · AWS EKS
 
 ### 🤖 [twinmind-assignment](https://github.com/yashaswinidinesh/twinmind-assignment)
-- Next.js · TypeScript · Whisper · Groq API · FastAPI · PostgreSQL
+- Next.js · React · TypeScript · Whisper · Groq API · SSE
 
-### 🧠 [Debate-Intelligence-System](https://github.com/yashaswinidinesh/Debate-Intelligence-System-)
+### 🧠 [Debate-Intelligence-System-](https://github.com/yashaswinidinesh/Debate-Intelligence-System-)
 - Python · FastAPI · LangChain · Redis · WebSocket · React
 
 ### 🔍 [Cross-Query](https://github.com/yashaswinidinesh/Cross-Query)
 - Python · FastAPI · CLIP · Whisper · Docker
 
 ### 🌐 [Network-Path-Analyzer](https://github.com/yashaswinidinesh/Network-Path-Analyzer)
-- C++ · Python · TCP/IP · Raw Sockets · PostgreSQL · Prometheus
+- C++17 · Python · TCP/IP · Raw Sockets · PostgreSQL · Prometheus
+
+### 🚘 [Occupancy-Grid-Prediction](https://github.com/yashaswinidinesh/Occupancy-Grid-Prediction)
+- Python · PyTorch · EfficientNet-B4 · Transformer · MLflow
+
+### 🕵️ [Shadow-mode-Detector-](https://github.com/yashaswinidinesh/Shadow-mode-Detector-)
+- Python · PyTorch · SQLite · Streamlit · Pandas
+
+### 🚨 [incident-commander](https://github.com/yashaswinidinesh/incident-commander)
+- Python · React · PostgreSQL · SSE · GitHub Actions
+
+### 📡 [haloscope](https://github.com/yashaswinidinesh/haloscope-end-to-end-observability-for-ml-and-genai-systems-in-production)
+- Go · Kafka · Prometheus · Grafana · OpenTelemetry
+
+### 🔁 [always-on-harness](https://github.com/yashaswinidinesh/always-on-harness)
+- Python · inbox · timers · persistent memory · permissions
+
+### 🗣️ [cf_ai_standup_coach](https://github.com/yashaswinidinesh/cf_ai_standup_coach)
+- TypeScript · Cloudflare Workers
+
+### 🛡️ [cmpe295a-red-team-blue-team-prototype](https://github.com/yashaswinidinesh/cmpe295a-red-team-blue-team-prototype)
+- Python
 
 ## 🏆 Achievements
 
